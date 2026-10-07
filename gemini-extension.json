@@ -1,0 +1,11 @@
+{
+  "name": "relaydesk",
+  "version": "1.0.0",
+  "description": "Connect Gemini CLI to computers, servers, and VMs you explicitly pair through RelayDesk.",
+  "mcpServers": {
+    "relaydesk": {
+      "httpUrl": "https://relay-desk-mjq6.vercel.app/mcp",
+      "description": "Operate explicitly paired Windows, macOS, and Linux computers, servers, and VMs through RelayDesk."
+    }
+  }
+}
