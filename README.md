@@ -5,7 +5,7 @@ RelayDesk is a hosted, OAuth-protected MCP server that lets supported AI assista
 ## MCP endpoint
 
 ```text
-https://relay-desk-mjq6.vercel.app/mcp
+https://getrelaydesk.space/mcp
 ```
 
 Transport: Streamable HTTP
@@ -28,7 +28,7 @@ Example configuration for clients that accept a remote URL:
 {
   "mcpServers": {
     "relaydesk": {
-      "url": "https://relay-desk-mjq6.vercel.app/mcp"
+      "url": "https://getrelaydesk.space/mcp"
     }
   }
 }
