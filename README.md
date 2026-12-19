@@ -5,12 +5,12 @@ RelayDesk is a hosted, OAuth-protected MCP server that lets supported AI assista
 ## MCP endpoint
 
 ```text
-https://getrelaydesk.space/mcp
+https://getrelaydesk.space/mcp-v2
 ```
 
 Transport: Streamable HTTP
 
-Authentication: OAuth
+Authentication: OAuth 2.1
 
 ## What it can do
 
@@ -28,7 +28,7 @@ Example configuration for clients that accept a remote URL:
 {
   "mcpServers": {
     "relaydesk": {
-      "url": "https://getrelaydesk.space/mcp"
+      "url": "https://getrelaydesk.space/mcp-v2"
     }
   }
 }
@@ -47,6 +47,12 @@ No API key should be pasted into configuration files. Authentication happens thr
 Product: https://getrelaydesk.space
 
 How it works: https://getrelaydesk.space/how-it-works
+
+## Official MCP Registry
+
+Registry identity: `io.github.Lakshay-24/relaydesk`
+
+The repository's `server.json` is the source of truth for the published remote endpoint. The workflow `.github/workflows/publish-mcp-registry.yml` can be run manually to publish a validated version using GitHub Actions OIDC.
 
 ## Repository scope
 
