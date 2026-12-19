@@ -1,13 +1,18 @@
 {
-  "name": "io.github.Lakshay-24/relaydesk-mcp",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Lakshay-24/relaydesk",
   "title": "RelayDesk",
-  "description": "Connect AI assistants to computers, servers, and VMs you explicitly pair.",
-  "version": "1.0.0",
+  "description": "Connect AI assistants to explicitly paired computers, servers, and VMs for permitted remote actions.",
+  "repository": {
+    "url": "https://github.com/Lakshay-24/relaydesk-mcp",
+    "source": "github"
+  },
+  "version": "1.1.0",
   "websiteUrl": "https://getrelaydesk.space",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://relay-desk-mjq6.vercel.app/mcp"
+      "url": "https://getrelaydesk.space/mcp-v2"
     }
   ]
 }
